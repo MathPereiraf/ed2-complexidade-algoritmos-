@@ -6,7 +6,7 @@ Trabalho educativo em vídeo desenvolvido para a disciplina de **Estruturas de D
 - **Integrantes da Dupla:**
   - **Luiz Gabriel**
   - **Matheus Pereira**
-- **Link do Vídeo (YouTube):** [Assistir ao vídeo no YouTube](COLAR_AQUI_O_LINK_DO_VIDEO_NO_YOUTUBE)
+- **Link do Vídeo (YouTube):** [Assistir ao vídeo no YouTube](https://www.youtube.com/watch?v=xrJ5FFyZ678)
 
 ---
 
